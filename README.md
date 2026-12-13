@@ -1,8 +1,7 @@
 # Smart Order Bar — Releases
 
 Download and update channel for **Smart Order Bar**, a Windows desktop app for
-sales forecasting and purchase automation in bars and restaurants
-(Electron + Python sidecar, local TimesFM forecasting).
+sales forecasting and purchase automation in bars and restaurants.
 
 The application source code is private. This repository hosts release
 artifacts only.
